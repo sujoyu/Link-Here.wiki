@@ -1,1 +1,1 @@
-Welcome to the Link-Here wiki!
+Welcome to the link_here wiki!
